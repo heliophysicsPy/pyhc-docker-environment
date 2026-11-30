@@ -148,7 +148,7 @@ astropy==8.0.3
     #   swxsoc
 astropy-healpix==2.0.1
     # via reproject
-astropy-iers-data==0.2026.11.23.0.35.53
+astropy-iers-data==0.2026.11.30.0.36.9
     # via astropy
 asttokens==3.0.2
     # via
@@ -206,7 +206,7 @@ cartopy==0.26.0
     #   pydarn
 ccsdspy==2.1.0
     # via -r docker/pyhc-environment/contents/packages.txt
-cdasws==1.8.18
+cdasws==1.8.19
     # via
     #   kaipy
     #   pyspedas
@@ -279,7 +279,7 @@ contourpy==1.4.0
     # via
     #   matplotlib
     #   sunpy
-coverage==7.17.5
+coverage==7.18.0
     # via pytest-cov
 cryptography==50.0.2
     # via
@@ -319,6 +319,8 @@ decorator==5.3.2
     #   obspy
 deepdiff==9.2.1
     # via pyhc-core
+defusedxml==0.7.1
+    # via cdasws
 dill==0.4.1
     # via
     #   lmfit
@@ -367,7 +369,7 @@ ffmpeg-python==0.2.0
     # via asilib
 fiasco==0.9.0
     # via -r docker/pyhc-environment/contents/packages.txt
-filelock==4.3.1
+filelock==4.3.2
     # via
     #   huggingface-hub
     #   python-discovery
@@ -444,7 +446,7 @@ graphemeu==0.7.2
     # via alive-progress
 gridaurora==1.3.4
     # via reesaurora
-grpcio==1.85.4
+grpcio==1.86.0
     # via
     #   chromadb
     #   opentelemetry-exporter-otlp-proto-grpc
@@ -510,7 +512,7 @@ hpack==4.2.0
     # via h2
 httpcore==1.0.9
     # via httpx
-httpcore2==2.16.2
+httpcore2==2.17.0
     # via httpx2
 httptools==0.9.0
     # via uvicorn
@@ -521,8 +523,9 @@ httpx==0.28.1
     #   helioai-agent
     #   mattermostautodriver
     #   swxsoc
-httpx2==2.16.2
+httpx2==2.17.0
     # via
+    #   cdasws
     #   google-genai
     #   helioai-agent
     #   huggingface-hub
@@ -544,11 +547,11 @@ hvpy==1.1.0
     # via sunpy
 hyperframe==6.1.0
     # via h2
-hypothesis==6.170.22
+hypothesis==6.170.27
     # via
     #   pyhc-core
     #   pytest-astropy
-icecream==2.2.0
+icecream==2.3.0
     # via swvo
 identify==2.6.20
     # via pre-commit
@@ -601,7 +604,7 @@ isodate==0.7.2
     # via
     #   hapiclient
     #   zeep
-itables==2.9.1
+itables==2.9.2
     # via sunpy
 itsdangerous==2.2.0
     # via flask
@@ -704,7 +707,7 @@ loguru==0.8.0
     #   mt-timeseries
 lowtran==3.1.0
     # via -r docker/pyhc-environment/contents/packages.txt
-lxml==6.2.0
+lxml==6.2.1
     # via
     #   glymur
     #   obspy
@@ -805,7 +808,7 @@ mpmath==1.4.1
     #   sympy
 msgpack==1.2.4
     # via blosc2
-msgspec==0.22.0
+msgspec==0.23.0
     # via
     #   speasy
     #   zarr
@@ -833,7 +836,7 @@ multidict==6.9.1
     #   yarl
 multiprocess==0.70.19
     # via pathos
-narwhals==2.29.0
+narwhals==2.30.0
     # via
     #   bokeh
     #   plotly
@@ -1121,7 +1124,7 @@ packaging==26.4
     #   zarr
 palettable==3.3.3
     # via geospacelab
-pandas==3.1.1
+pandas==3.1.2
     # via
     #   asilib
     #   cloudcatalog
@@ -1189,7 +1192,7 @@ plasmapy==2026.2.0
     #   fiasco
     #   helioai-agent
     #   pyhc-core
-platformdirs==4.14.8
+platformdirs==4.14.9
     # via
     #   choreographer
     #   csem-midl
@@ -1351,7 +1354,7 @@ pyqtwebengine==5.15.7
     # via pytplot
 pyqtwebengine-qt5==5.15.19
     # via pyqtwebengine
-pyrfu==2.6.4
+pyrfu==2.6.5
     # via -r docker/pyhc-environment/contents/packages.txt
 pysat==3.2.2
     # via
@@ -1360,9 +1363,9 @@ pysat==3.2.2
     #   pysatspaceweather
 pysatspaceweather==0.0.10
     # via pysat
-pysciqlop-cache==0.4.3
+pysciqlop-cache==0.4.4
     # via speasy
-pyshp==3.1.9
+pyshp==3.1.10
     # via
     #   asilib
     #   cartopy
@@ -1488,7 +1491,7 @@ python-dateutil==2.9.0.post0
     #   sunpy
     #   swvo
     #   themisasi
-python-discovery==1.9.7
+python-discovery==1.9.9
     # via virtualenv
 python-dotenv==1.2.4
     # via
@@ -1505,7 +1508,7 @@ pytplot-mpl-temp==2.2.79
     # via -r docker/pyhc-environment/contents/packages.txt
 pytz==2026.6
     # via flask-restful
-pyucalgarysrs==1.28.2
+pyucalgarysrs==1.28.3
     # via pyaurorax
 pyverbplt==24.9
     # via kamodo-ccmc
@@ -1554,7 +1557,7 @@ referencing==0.37.0
     # via
     #   jsonschema
     #   jsonschema-specifications
-regex==2026.11.25
+regex==2026.11.30
     # via transformers
 regularizepsf==1.2.1
     # via -r docker/pyhc-environment/contents/packages.txt
@@ -1565,7 +1568,6 @@ reproject==0.21.0
 requests==2.34.2
     # via
     #   asilib
-    #   cdasws
     #   csem-midl
     #   gcmprocpy
     #   geomagindices
@@ -1746,7 +1748,7 @@ sniffio==1.3.1
     #   openai
 snowballstemmer==3.1.1
     # via pydocstyle
-solarmach==0.5.7
+solarmach==0.6.0
     # via -r docker/pyhc-environment/contents/packages.txt
 solo-epd-loader==0.4.4
     # via -r docker/pyhc-environment/contents/packages.txt
@@ -1833,7 +1835,7 @@ tenacity==9.1.4
     #   google-genai
 termcolor==3.3.0
     # via pyaurorax
-texttable==1.7.3
+texttable==1.7.4
     # via
     #   pyaurorax
     #   pyucalgarysrs
@@ -1910,7 +1912,7 @@ truststore==0.10.5
     # via
     #   httpcore2
     #   httpx2
-ty==0.0.112
+ty==0.0.115
     # via richpool
 typer==0.29.3
     # via
@@ -1966,7 +1968,7 @@ urllib3==2.8.0
     #   speasy
 uv==0.13.10
     # via sciqlop
-uvicorn==0.54.0
+uvicorn==0.55.0
     # via
     #   chromadb
     #   helioai-agent
@@ -1975,7 +1977,7 @@ uvloop==0.23.0
     # via uvicorn
 viresclient==0.16.0
     # via -r docker/pyhc-environment/contents/packages.txt
-virtualenv==21.15.13
+virtualenv==21.15.14
     # via pre-commit
 watchfiles==1.3.0
     # via uvicorn

@@ -97,7 +97,7 @@ pyflct | 0.3.1
 pyhc-core[tests] | 0.0.9
 pyIntensityFeatures | 0.2.0
 pymap3d | 3.2.0
-pyrfu | 2.6.4
+pyrfu | 2.6.5
 pysat | 3.2.2
 pyspedas | 2.3.0
 pytplot | 1.7.28
@@ -110,7 +110,7 @@ savic | 1.2.7
 sciencedates | 1.5.0
 SciQLop | 0.14.1
 SkyWinder | 0.0.3
-solarmach | 0.5.7
+solarmach | 0.6.0
 solo-epd-loader | 0.4.4
 space-packet-parser | 6.2.0
 spacepy | 0.7.0
