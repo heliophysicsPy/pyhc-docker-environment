@@ -73,7 +73,7 @@ goesutils | 1.0.8
 hapiclient | 0.3.3
 hapiplot | 0.2.2
 helioai-agent | 0.4.0
-hissw | 2.3
+hissw | 3.0.0
 igrf | 13.0.2
 iri2016 | 1.11.1
 irispy-lmsal | 0.9.1

@@ -162,7 +162,7 @@ attrs==26.1.0
     #   jsonschema
     #   referencing
     #   zeep
-bcrypt==5.0.0
+bcrypt==5.1.0
     # via chromadb
 beautifulsoup4==4.15.0
     # via
@@ -281,7 +281,7 @@ contourpy==1.4.0
     #   sunpy
 coverage==7.18.0
     # via pytest-cov
-cryptography==50.0.2
+cryptography==51.0.0
     # via
     #   globus-sdk
     #   google-auth
@@ -291,7 +291,7 @@ csem-midl==1.1.4
     # via swvo
 cycler==0.12.1
     # via matplotlib
-cyclopts==5.5.3
+cyclopts==5.6.0
     # via speasy
 cython==3.3.2
     # via geospacelab
@@ -395,6 +395,8 @@ flatbuffers==25.12.19
     # via onnxruntime
 fonttools==4.69.1
     # via matplotlib
+formulaic==1.2.2
+    # via statsmodels
 fortranformat==2.0.3
     # via fiasco
 frozenlist==1.8.0
@@ -506,7 +508,7 @@ helioai-agent==0.4.0
     # via -r docker/pyhc-environment/contents/packages.txt
 hf-xet==1.8.0
     # via huggingface-hub
-hissw==2.3
+hissw==3.0.0
     # via -r docker/pyhc-environment/contents/packages.txt
 hpack==4.2.0
     # via h2
@@ -535,6 +537,7 @@ httpx2==2.17.0
 huggingface-hub==2.5.0
     # via
     #   helioai-agent
+    #   kernels
     #   sentence-transformers
     #   tokenizers
     #   transformers
@@ -578,6 +581,8 @@ importlib-resources==7.1.0
     #   hatanaka
 iniconfig==2.3.1
     # via pytest
+interface-meta==2.0.1
+    # via formulaic
 ipykernel==7.4.0
     # via helioai-agent
 ipympl==0.10.0
@@ -676,6 +681,8 @@ kamodo-ccmc==26.11.4
     #   pyhc-core
 kamodo-core-official==26.9.1
     # via kamodo-ccmc
+kernels==0.19.1
+    # via transformers
 keyring==25.7.0
     # via
     #   geospacelab
@@ -818,16 +825,16 @@ msise00==1.11.1
     #   reesaurora
 mt-io==0.0.5
     # via mth5
-mt-metadata==1.0.13
+mt-metadata==1.0.17
     # via
     #   mt-io
     #   mt-timeseries
     #   mth5
-mt-timeseries==0.0.2
+mt-timeseries==0.0.4
     # via
     #   mt-io
     #   mth5
-mth5==0.6.9
+mth5==0.6.11
     # via pyhc-core
 multidict==6.9.1
     # via
@@ -839,6 +846,7 @@ multiprocess==0.70.19
 narwhals==2.30.0
     # via
     #   bokeh
+    #   formulaic
     #   plotly
     #   scikit-learn
 natsort==8.4.0
@@ -926,6 +934,7 @@ numpy==2.5.5
     #   drms
     #   enlilviz
     #   fiasco
+    #   formulaic
     #   gcmprocpy
     #   geomagindices
     #   geopack
@@ -939,6 +948,7 @@ numpy==2.5.5
     #   h5py
     #   hapiclient
     #   helioai-agent
+    #   hissw
     #   igrf
     #   imageio
     #   ipympl
@@ -969,6 +979,7 @@ numpy==2.5.5
     #   onnxruntime
     #   opencv-python
     #   pandas
+    #   patsy
     #   pims
     #   plasmapy
     #   pyaurorax
@@ -1010,6 +1021,7 @@ numpy==2.5.5
     #   speasy
     #   spiceypy
     #   sscws
+    #   statsmodels
     #   streamtracer
     #   sunkit-image
     #   sunkit-instruments
@@ -1027,7 +1039,7 @@ numpy==2.5.5
     #   xarray
     #   xgboost
     #   zarr
-nvidia-nccl-cu13==2.32.6
+nvidia-nccl-cu13==2.32.7
     # via xgboost
 oauthlib==4.0.1
     # via
@@ -1041,14 +1053,14 @@ ommbv==1.1.0
     # via -r docker/pyhc-environment/contents/packages.txt
 onnxruntime==1.32.0
     # via chromadb
-openai==3.60.0
+openai==3.62.2
     # via helioai-agent
 opencv-python==4.14.0.94
     # via
     #   asilib
     #   pyucalgarysrs
     #   sunpy
-opentelemetry-api==1.45.2
+opentelemetry-api==1.45.3
     # via
     #   chromadb
     #   fastapi
@@ -1056,22 +1068,22 @@ opentelemetry-api==1.45.2
     #   opentelemetry-exporter-otlp-proto-grpc
     #   opentelemetry-sdk
     #   opentelemetry-semantic-conventions
-opentelemetry-exporter-otlp-common==0.66b2
+opentelemetry-exporter-otlp-common==0.66b3
     # via opentelemetry-exporter-otlp-proto-grpc
-opentelemetry-exporter-otlp-proto-common==1.45.2
+opentelemetry-exporter-otlp-proto-common==1.45.3
     # via opentelemetry-exporter-otlp-proto-grpc
-opentelemetry-exporter-otlp-proto-grpc==1.45.2
+opentelemetry-exporter-otlp-proto-grpc==1.45.3
     # via chromadb
-opentelemetry-proto==1.45.2
+opentelemetry-proto==1.45.3
     # via
     #   opentelemetry-exporter-otlp-proto-common
     #   opentelemetry-exporter-otlp-proto-grpc
-opentelemetry-sdk==1.45.2
+opentelemetry-sdk==1.45.3
     # via
     #   chromadb
     #   opentelemetry-exporter-otlp-common
     #   opentelemetry-exporter-otlp-proto-grpc
-opentelemetry-semantic-conventions==0.66b2
+opentelemetry-semantic-conventions==0.66b3
     # via opentelemetry-sdk
 orderly-set==5.5.0
     # via deepdiff
@@ -1095,10 +1107,12 @@ packaging==26.4
     #   huggingface-hub
     #   ipykernel
     #   kaleido
+    #   kernels
     #   lazy-loader
     #   matplotlib
     #   netcdf4
     #   onnxruntime
+    #   patsy
     #   pims
     #   plasmapy
     #   plotly
@@ -1113,6 +1127,7 @@ packaging==26.4
     #   scikit-image
     #   sciqlop
     #   speasy
+    #   statsmodels
     #   streamtracer
     #   sunkit-instruments
     #   sunpy
@@ -1130,6 +1145,7 @@ pandas==3.1.2
     #   cloudcatalog
     #   csem-midl
     #   drms
+    #   formulaic
     #   geomagindices
     #   geospacelab
     #   hapiclient
@@ -1152,6 +1168,7 @@ pandas==3.1.2
     #   solarmach
     #   solo-epd-loader
     #   speasy
+    #   statsmodels
     #   sunkit-instruments
     #   sunpy
     #   swvo
@@ -1171,6 +1188,8 @@ pathos==0.3.5
     # via
     #   mcalf
     #   richpool
+patsy==1.0.3
+    # via statsmodels
 pexpect==4.9.0
     # via ipython
 pillow==13.0.0
@@ -1365,24 +1384,24 @@ pysatspaceweather==0.0.10
     # via pysat
 pysciqlop-cache==0.4.4
     # via speasy
-pyshp==3.1.10
+pyshp==3.1.11
     # via
     #   asilib
     #   cartopy
-pyside6==6.12.0
+pyside6==6.12.1
     # via gcmprocpy
-pyside6-addons==6.12.0
+pyside6-addons==6.12.1
     # via
     #   pyside6
     #   pyside6-webengine
-pyside6-essentials==6.12.0
+pyside6-essentials==6.12.1
     # via
     #   pyside6
     #   pyside6-addons
     #   pyside6-pdf
-pyside6-pdf==6.12.0.140
+pyside6-pdf==6.12.1.140
     # via pyside6
-pyside6-webengine==6.12.0.140
+pyside6-webengine==6.12.1.140
     # via pyside6
 pysocks==1.7.1
     # via speasy
@@ -1527,6 +1546,7 @@ pyyaml==6.0.4
     #   helioai-agent
     #   huggingface-hub
     #   kamodo-core-official
+    #   kernels
     #   kubernetes
     #   mcalf
     #   mth5
@@ -1663,6 +1683,7 @@ scipy==1.18.1
     #   asilib
     #   dascutils
     #   dask-image
+    #   formulaic
     #   gcmprocpy
     #   geopack
     #   geospacelab
@@ -1701,6 +1722,7 @@ scipy==1.18.1
     #   solarmach
     #   spacepy
     #   speasy
+    #   statsmodels
     #   sunkit-image
     #   sunkit-instruments
     #   sunkit-magex
@@ -1728,7 +1750,7 @@ shapely==2.2.0
     # via cartopy
 shellingham==1.5.4
     # via typer
-shiboken6==6.12.0
+shiboken6==6.12.1
     # via pyside6-essentials
 simplejson==4.3.0
     # via choreographer
@@ -1754,7 +1776,7 @@ solo-epd-loader==0.4.4
     # via -r docker/pyhc-environment/contents/packages.txt
 sortedcontainers==2.4.0
     # via hypothesis
-soupsieve==4.1.3
+soupsieve==4.1.4
     # via beautifulsoup4
 space-packet-parser==6.2.0
     # via -r docker/pyhc-environment/contents/packages.txt
@@ -1789,6 +1811,10 @@ starlette==1.10.0
     #   fastapi
     #   mcp
     #   sse-starlette
+statsmodels==0.15.0
+    # via
+    #   mt-timeseries
+    #   mth5
 streamtracer==2.7.0
     # via sunkit-magex
 structlog==26.1.0
@@ -1863,7 +1889,9 @@ tomli==2.5.0
 tomli-w==1.2.0
     # via sciqlop
 tomlkit==0.15.3
-    # via pyspedas
+    # via
+    #   kernels
+    #   pyspedas
 toolz==1.2.0
     # via
     #   dask
@@ -1906,13 +1934,13 @@ traitlets==5.16.1
     #   jupyter-core
     #   matplotlib-inline
     #   nbformat
-transformers==5.24.1
+transformers==5.25.0
     # via sentence-transformers
 truststore==0.10.5
     # via
     #   httpcore2
     #   httpx2
-ty==0.0.115
+ty==1.0.0
     # via richpool
 typer==0.29.3
     # via
@@ -1925,6 +1953,7 @@ typing-extensions==4.16.0
     #   beautifulsoup4
     #   chromadb
     #   fastapi
+    #   formulaic
     #   google-genai
     #   grpcio
     #   huggingface-hub
@@ -1966,7 +1995,7 @@ urllib3==2.8.0
     #   responses
     #   savic
     #   speasy
-uv==0.13.10
+uv==0.13.12
     # via sciqlop
 uvicorn==0.55.0
     # via
@@ -2008,6 +2037,7 @@ wmm2020==1.1.1
 wrapt==1.17.3
     # via
     #   aiobotocore
+    #   formulaic
     #   plasmapy
 xarray==2026.9.0
     # via
