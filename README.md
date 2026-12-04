@@ -123,6 +123,6 @@ sunraster | 0.7.0
 swvo | 1.2.9
 swxsoc | 0.2.4
 themisasi | 1.2.0
-viresclient | 0.16.0
+viresclient | 0.17.0
 wmm2015 | 1.1.1
 wmm2020 | 1.1.1
