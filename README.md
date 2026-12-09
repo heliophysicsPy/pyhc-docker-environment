@@ -68,7 +68,7 @@ fiasco | 0.9.0
 gcmprocpy | 1.5.2
 geopack | 1.0.13
 georinex | 1.16.2
-geospacelab | 0.14.15
+geospacelab | 0.15.0
 goesutils | 1.0.8
 hapiclient | 0.3.3
 hapiplot | 0.2.2
