@@ -120,7 +120,7 @@ sunkit-image | 0.7.0
 sunkit-instruments | 0.6.2
 sunpy | 8.0.1
 sunraster | 0.7.0
-swvo | 1.2.9
+swvo | 1.3.0
 swxsoc | 0.2.4
 themisasi | 1.2.0
 viresclient | 0.17.0
