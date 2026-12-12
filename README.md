@@ -113,7 +113,7 @@ SkyWinder | 0.0.3
 solarmach | 0.6.0
 solo-epd-loader | 0.4.4
 space-packet-parser | 6.2.0
-spacepy | 0.7.0
+spacepy | 0.8.0
 speasy | 1.10.0
 spiceypy | 8.4.0
 sunkit-image | 0.7.0

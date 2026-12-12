@@ -17,7 +17,7 @@ kamodo-ccmc==26.11.4
 plasmapy==2026.2.0
 pysat==3.2.2
 pyspedas==2.3.0
-spacepy==0.7.0
+spacepy==0.8.0
 sunpy==8.0.1
 
 # --- Community Packages ---
