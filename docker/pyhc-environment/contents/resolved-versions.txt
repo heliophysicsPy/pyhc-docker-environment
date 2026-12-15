@@ -33,6 +33,7 @@ aiohttp==3.14.5
     #   aiobotocore
     #   aiohttp-retry
     #   dkist
+    #   gfz-api-client
     #   kubernetes
     #   mattermostautodriver
     #   parfive
@@ -63,6 +64,7 @@ anyio==4.16.0
     #   google-genai
     #   httpx
     #   httpx2
+    #   jupyter-server
     #   mcp
     #   openai
     #   sse-starlette
@@ -76,6 +78,12 @@ appdirs==1.4.4
     # via
     #   ccsdspy
     #   speasy
+argon2-cffi==25.1.0
+    # via jupyter-server
+argon2-cffi-bindings==26.2.0
+    # via argon2-cffi
+arrow==1.4.0
+    # via isoduration
 asdf==6.0.0
     # via
     #   asdf-astropy
@@ -154,6 +162,8 @@ asttokens==3.0.2
     # via
     #   icecream
     #   stack-data
+async-lru==2.5.0
+    # via jupyterlab
 attrs==26.1.0
     # via
     #   aiohttp
@@ -162,15 +172,20 @@ attrs==26.1.0
     #   jsonschema
     #   referencing
     #   zeep
+babel==2.19.0
+    # via jupyterlab-server
 bcrypt==5.1.0
     # via chromadb
 beautifulsoup4==4.15.0
     # via
     #   asilib
     #   geospacelab
+    #   nbconvert
     #   pyzenodo3
     #   sunpy
     #   swvo
+bezpy==0.5.0
+    # via kaipy
 bitstruct==8.24.0
     # via ccsdspy
 blinker==1.9.0
@@ -200,6 +215,7 @@ build==1.6.1
 cartopy==0.26.0
     # via
     #   gcmprocpy
+    #   kaipy
     #   pyaurorax
     #   pydarn
 ccsdspy==2.1.0
@@ -229,12 +245,16 @@ certifi==2026.11.20
     #   httpx
     #   kubernetes
     #   netcdf4
+    #   pyogrio
     #   pyproj
     #   pyspedas
     #   requests
     #   speasy
+    #   supermag-api
 cffi==2.1.1
-    # via cryptography
+    # via
+    #   argon2-cffi-bindings
+    #   cryptography
 cfgv==3.5.0
     # via pre-commit
 cftime==1.6.6.1
@@ -260,7 +280,9 @@ cloudpickle==3.1.3
     #   dask
     #   joblib
 cmasher==1.9.4
-    # via solarmach
+    # via
+    #   kaipy
+    #   solarmach
 colorama==0.4.6
     # via
     #   icecream
@@ -271,8 +293,6 @@ comm==0.2.3
     # via
     #   ipykernel
     #   ipywidgets
-configparser==7.3.0
-    # via kaipy
 contourpy==1.4.0
     # via
     #   matplotlib
@@ -318,13 +338,15 @@ decorator==5.3.2
 deepdiff==9.3.0
     # via pyhc-core
 defusedxml==0.7.1
-    # via cdasws
+    # via
+    #   cdasws
+    #   nbconvert
 dill==0.4.1
     # via
     #   lmfit
     #   multiprocess
     #   pathos
-diskcache==5.6.3
+diskcache==5.6.4
     # via speasy
 distance==0.1.3
     # via swvo
@@ -397,6 +419,8 @@ formulaic==1.2.2
     # via statsmodels
 fortranformat==2.0.3
     # via fiasco
+fqdn==1.6.0
+    # via jsonschema
 frozenlist==1.8.0
     # via
     #   aiohttp
@@ -424,10 +448,14 @@ geopack==1.0.13
     #   geospacelab
     #   helioai-agent
     #   pyspedas
+geopandas==1.2.1
+    # via kaipy
 georinex==1.16.2
     # via -r docker/pyhc-environment/contents/packages.txt
 geospacelab==0.15.0
     # via -r docker/pyhc-environment/contents/packages.txt
+gfz-api-client==0.1.0
+    # via kaipy
 globus-sdk==4.11.0
     # via dkist
 glymur==0.15.0.post2
@@ -529,6 +557,7 @@ httpx2==2.18.1
     #   google-genai
     #   helioai-agent
     #   huggingface-hub
+    #   jupyterlab
     #   mcp
     #   openai
     #   sscws
@@ -548,7 +577,7 @@ hvpy==1.1.0
     # via sunpy
 hyperframe==6.1.0
     # via h2
-hypothesis==6.173.3
+hypothesis==6.174.1
     # via
     #   pyhc-core
     #   pytest-astropy
@@ -562,6 +591,7 @@ idna==3.22
     #   email-validator
     #   httpx
     #   httpx2
+    #   jsonschema
     #   requests
     #   yarl
 igrf==13.0.2
@@ -582,7 +612,9 @@ iniconfig==2.3.1
 interface-meta==2.0.1
     # via formulaic
 ipykernel==7.4.0
-    # via helioai-agent
+    # via
+    #   helioai-agent
+    #   jupyterlab
 ipympl==0.10.0
     # via gcmprocpy
 ipython==9.19.1
@@ -607,6 +639,8 @@ isodate==0.7.2
     # via
     #   hapiclient
     #   zeep
+isoduration==20.11.0
+    # via jsonschema
 itables==2.9.2
     # via sunpy
 itsdangerous==2.2.0
@@ -632,6 +666,10 @@ jinja2==3.1.6
     #   bokeh
     #   flask
     #   hissw
+    #   jupyter-server
+    #   jupyterlab
+    #   jupyterlab-server
+    #   nbconvert
     #   pytest-mpl
     #   solarmach
     #   torch
@@ -651,26 +689,58 @@ joblib==1.6.0
     #   scikit-learn
 jplephem==2.24
     # via sunpy
+json5==0.17.3
+    # via jupyterlab-server
+jsonpointer==3.12
+    # via jsonschema
 jsonschema==4.26.0
     # via
     #   chromadb
+    #   jupyter-events
+    #   jupyterlab-server
     #   mcp
     #   nbformat
 jsonschema-specifications==2025.9.1
     # via jsonschema
+jupyter-builder==1.4.0
+    # via jupyterlab
 jupyter-client==8.10.0
-    # via ipykernel
+    # via
+    #   ipykernel
+    #   jupyter-server
+    #   nbclient
 jupyter-core==5.9.1
     # via
     #   ipykernel
+    #   jupyter-builder
     #   jupyter-client
+    #   jupyter-server
+    #   jupyterlab
+    #   nbclient
+    #   nbconvert
     #   nbformat
+jupyter-events==0.12.1
+    # via jupyter-server
+jupyter-lsp==2.3.1
+    # via jupyterlab
+jupyter-server==2.21.2
+    # via
+    #   jupyter-lsp
+    #   jupyterlab
+    #   jupyterlab-server
+    #   notebook-shim
+jupyter-server-terminals==0.5.4
+    # via jupyter-server
+jupyterlab==4.7.0
+    # via kaipy
+jupyterlab-pygments==0.3.0
+    # via nbconvert
+jupyterlab-server==2.29.0
+    # via jupyterlab
 jupyterlab-widgets==3.0.17
     # via ipywidgets
-kaipy==1.0.6
-    # via
-    #   -c docker/pyhc-environment/contents/constraints.txt
-    #   -r docker/pyhc-environment/contents/packages.txt
+kaipy==1.1.6
+    # via -r docker/pyhc-environment/contents/packages.txt
 kaleido==1.5.2
     # via kamodo-core-official
 kamodo-ccmc==26.11.4
@@ -691,6 +761,8 @@ kiwisolver==1.5.1
     # via matplotlib
 kubernetes==37.0.3
     # via chromadb
+lark==1.3.1
+    # via rfc3987-syntax
 lazy-loader==0.6
     # via
     #   scikit-image
@@ -737,6 +809,7 @@ markupsafe==3.0.4
     # via
     #   flask
     #   jinja2
+    #   nbconvert
     #   werkzeug
 mat73==0.65
     # via swvo
@@ -796,6 +869,8 @@ mcp-types==2.3.0
     # via mcp
 mdurl==0.1.2
     # via markdown-it-py
+mistune==3.4.0
+    # via nbconvert
 mmh3==5.3.2
     # via chromadb
 more-itertools==11.2.1
@@ -851,10 +926,17 @@ narwhals==2.31.0
     #   scikit-learn
 natsort==8.4.0
     # via geospacelab
+nbclient==0.11.0
+    # via nbconvert
+nbconvert==7.18.0
+    # via jupyter-server
 nbformat==5.11.1
     # via
     #   helioai-agent
+    #   jupyter-server
     #   kamodo-ccmc
+    #   nbclient
+    #   nbconvert
 ncompress==1.0.2
     # via
     #   georinex
@@ -877,6 +959,7 @@ netcdf4==1.7.5.1.post1
     #   gcmprocpy
     #   georinex
     #   geospacelab
+    #   kaipy
     #   kamodo-ccmc
     #   pyistp
     #   pysat
@@ -893,6 +976,8 @@ nexradutils==1.0.0
     # via -r docker/pyhc-environment/contents/packages.txt
 nodeenv==1.12.0
     # via pre-commit
+notebook-shim==0.2.4
+    # via jupyterlab
 numba==0.68.1
     # via pyrfu
 numcodecs==0.17.1
@@ -912,6 +997,7 @@ numpy==2.5.5
     #   asilib
     #   astropy
     #   astropy-healpix
+    #   bezpy
     #   blosc2
     #   bokeh
     #   bottleneck
@@ -938,6 +1024,7 @@ numpy==2.5.5
     #   gcmprocpy
     #   geomagindices
     #   geopack
+    #   geopandas
     #   georinex
     #   geospacelab
     #   glymur
@@ -988,8 +1075,8 @@ numpy==2.5.5
     #   pydarnio
     #   pyerfa
     #   pyflct
-    #   pyhdf
     #   pyintensityfeatures
+    #   pyogrio
     #   pyqtgraph
     #   pyrfu
     #   pysat
@@ -1103,13 +1190,19 @@ packaging==26.4
     #   cartopy
     #   dask
     #   dkist
+    #   geopandas
     #   h5netcdf
     #   huggingface-hub
     #   ipykernel
+    #   jupyter-events
+    #   jupyter-server
+    #   jupyterlab
+    #   jupyterlab-server
     #   kaleido
     #   kernels
     #   lazy-loader
     #   matplotlib
+    #   nbconvert
     #   netcdf4
     #   onnxruntime
     #   patsy
@@ -1117,6 +1210,7 @@ packaging==26.4
     #   plasmapy
     #   plotly
     #   pyflct
+    #   pyogrio
     #   pysatspaceweather
     #   pytest
     #   pytest-doctestplus
@@ -1142,11 +1236,13 @@ palettable==3.3.3
 pandas==3.1.2
     # via
     #   asilib
+    #   bezpy
     #   cloudcatalog
     #   csem-midl
     #   drms
     #   formulaic
     #   geomagindices
+    #   geopandas
     #   geospacelab
     #   hapiclient
     #   irispy-lmsal
@@ -1171,9 +1267,12 @@ pandas==3.1.2
     #   statsmodels
     #   sunkit-instruments
     #   sunpy
+    #   supermag-api
     #   swvo
     #   viresclient
     #   xarray
+pandocfilters==1.5.1
+    # via nbconvert
 parfive==2.3.1
     # via
     #   dkist
@@ -1242,6 +1341,8 @@ pre-commit==4.7.0
     # via richpool
 progressbar==2.5
     # via kaipy
+prometheus-client==0.26.0
+    # via jupyter-server
 prompt-toolkit==3.0.53
     # via ipython
 propcache==0.5.4
@@ -1256,10 +1357,13 @@ protobuf==7.37.0
 psutil==7.2.2
     # via
     #   ipython
+    #   kaipy
     #   kamodo-ccmc
     #   sunpy
 ptyprocess==0.7.0
-    # via pexpect
+    # via
+    #   pexpect
+    #   terminado
 pure-eval==0.2.4
     # via stack-data
 py-cpuinfo==9.0.0
@@ -1325,13 +1429,12 @@ pygments==2.21.0
     #   icecream
     #   ipython
     #   ipython-pygments-lexers
+    #   nbconvert
     #   pytest
     #   rich
     #   rich-rst
 pyhc-core==0.0.9
     # via -r docker/pyhc-environment/contents/packages.txt
-pyhdf==0.11.7
-    # via kaipy
 pyintensityfeatures==0.2.0
     # via -r docker/pyhc-environment/contents/packages.txt
 pyistp==0.9.3
@@ -1346,6 +1449,8 @@ pymap3d==3.2.0
     #   amisrsynthdata
     #   asilib
     #   dascutils
+pyogrio==0.13.0
+    # via geopandas
 pyparsing==3.3.3
     # via matplotlib
 pypika==0.51.1
@@ -1353,6 +1458,7 @@ pypika==0.51.1
 pyproj==3.8.0
     # via
     #   cartopy
+    #   geopandas
     #   mt-metadata
     #   pyaurorax
 pyproject-hooks==1.3.3
@@ -1413,7 +1519,6 @@ pyspedas==2.3.0
     #   pyhc-core
 pytest==9.2.0
     # via
-    #   kaipy
     #   kamodo-core-official
     #   pyhc-core
     #   pysat
@@ -1465,7 +1570,7 @@ pytest-mpl==0.19.0
     # via sunpy
 pytest-ordering==0.6
     # via pysat
-pytest-regressions==2.11.0
+pytest-regressions==3.0.0
     # via pyhc-core
 pytest-remotedata==0.4.3
     # via pytest-astropy
@@ -1482,6 +1587,7 @@ python-casacore==3.8.1
 python-dateutil==2.9.0.post0
     # via
     #   aiobotocore
+    #   arrow
     #   asilib
     #   botocore
     #   cdasws
@@ -1520,6 +1626,8 @@ python-dotenv==1.2.4
     #   uvicorn
 python-forge==18.6.0
     # via kamodo-core-official
+python-json-logger==4.2.0
+    # via jupyter-events
 python-multipart==0.0.34
     # via mcp
 pytplot==1.7.28
@@ -1546,6 +1654,7 @@ pyyaml==6.0.5
     #   donfig
     #   helioai-agent
     #   huggingface-hub
+    #   jupyter-events
     #   kamodo-core-official
     #   kernels
     #   kubernetes
@@ -1568,6 +1677,7 @@ pyzmq==27.3.0
     # via
     #   ipykernel
     #   jupyter-client
+    #   jupyter-server
 rank-bm25==0.2.2
     # via helioai-agent
 rbamlib==26.2
@@ -1578,6 +1688,7 @@ referencing==0.37.0
     # via
     #   jsonschema
     #   jsonschema-specifications
+    #   jupyter-events
 regex==2026.12.10
     # via transformers
 regularizepsf==1.2.1
@@ -1593,12 +1704,14 @@ requests==2.34.2
     #   gcmprocpy
     #   geomagindices
     #   geospacelab
+    #   gfz-api-client
     #   globus-sdk
     #   goesutils
     #   google-auth
     #   google-genai
     #   gridaurora
     #   hvpy
+    #   jupyterlab-server
     #   kamodo-core-official
     #   kubernetes
     #   nexradutils
@@ -1629,6 +1742,16 @@ requests-toolbelt==1.0.0
     # via zeep
 responses==0.26.3
     # via sunpy
+rfc3339-validator==0.1.4
+    # via
+    #   jsonschema
+    #   jupyter-events
+rfc3986-validator==0.1.1
+    # via
+    #   jsonschema
+    #   jupyter-events
+rfc3987-syntax==1.1.0
+    # via jsonschema
 rich==15.0.0
     # via
     #   blosc2
@@ -1682,6 +1805,7 @@ scikit-learn==1.10.0
 scipy==1.18.1
     # via
     #   asilib
+    #   bezpy
     #   dascutils
     #   dask-image
     #   formulaic
@@ -1737,6 +1861,8 @@ secretstorage==3.5.0
     # via keyring
 semantic-version==2.10.0
     # via asdf
+send2trash==2.2.0
+    # via jupyter-server
 sentence-transformers==6.3.0
     # via helioai-agent
 sep==1.4.1
@@ -1748,7 +1874,11 @@ setuptools==84.2.1
 sgp4==2.27
     # via kamodo-ccmc
 shapely==2.2.0
-    # via cartopy
+    # via
+    #   bezpy
+    #   cartopy
+    #   geopandas
+    #   kaipy
 shellingham==1.5.4
     # via typer
 shiboken6==6.12.1
@@ -1759,10 +1889,13 @@ six==1.17.0
     # via
     #   flask-restful
     #   python-dateutil
+    #   rfc3339-validator
 skywinder==0.0.3
     # via -r docker/pyhc-environment/contents/packages.txt
 slack-sdk==3.51.0
-    # via swxsoc
+    # via
+    #   kaipy
+    #   swxsoc
 slicerator==1.1.0
     # via pims
 sniffio==1.3.1
@@ -1803,7 +1936,7 @@ sqlalchemy==2.1.10
     #   obspy
 sscws==2.5.3
     # via geospacelab
-sse-starlette==3.8.0
+sse-starlette==4.0.0
     # via mcp
 stack-data==0.6.3
     # via ipython
@@ -1846,6 +1979,8 @@ sunraster==0.7.0
     # via
     #   -r docker/pyhc-environment/contents/packages.txt
     #   irispy-lmsal
+supermag-api==0.0.6
+    # via kaipy
 swvo==1.3.1
     # via -r docker/pyhc-environment/contents/packages.txt
 swxsoc==0.2.4
@@ -1862,6 +1997,10 @@ tenacity==9.1.4
     #   google-genai
 termcolor==3.4.0
     # via pyaurorax
+terminado==0.19.0
+    # via
+    #   jupyter-server
+    #   jupyter-server-terminals
 texttable==1.7.5
     # via
     #   pyaurorax
@@ -1907,12 +2046,16 @@ tornado==6.6.2
     #   bokeh
     #   ipykernel
     #   jupyter-client
+    #   jupyter-server
+    #   jupyterlab
+    #   terminado
 tqdm==4.70.1
     # via
     #   chromadb
     #   dkist
     #   geospacelab
     #   huggingface-hub
+    #   kaipy
     #   parfive
     #   plasmapy
     #   pyrfu
@@ -1931,9 +2074,15 @@ traitlets==5.16.1
     #   ipympl
     #   ipython
     #   ipywidgets
+    #   jupyter-builder
     #   jupyter-client
     #   jupyter-core
+    #   jupyter-events
+    #   jupyter-server
+    #   jupyterlab
     #   matplotlib-inline
+    #   nbclient
+    #   nbconvert
     #   nbformat
 transformers==5.27.1
     # via sentence-transformers
@@ -1941,6 +2090,8 @@ truststore==0.10.5
     # via
     #   httpcore2
     #   httpx2
+turbohtml==1.17.3
+    # via nbconvert
 ty==1.4.0
     # via richpool
 typer==0.29.3
@@ -1983,9 +2134,15 @@ typing-inspection==0.4.5
     #   mcp
     #   pydantic
     #   pydantic-settings
+tzdata==2026.6
+    # via arrow
+ujson==5.13.0
+    # via gfz-api-client
 uncertainties==3.2.3
     # via lmfit
-urllib3==2.8.0
+uri-template==1.3.0
+    # via jsonschema
+urllib3==2.8.1
     # via
     #   botocore
     #   cdasws
@@ -2013,8 +2170,12 @@ watchfiles==1.3.0
     # via uvicorn
 wcwidth==0.9.6
     # via prompt-toolkit
+webcolors==25.10.0
+    # via jsonschema
 websocket-client==1.9.2
-    # via kubernetes
+    # via
+    #   jupyter-server
+    #   kubernetes
 websockets==17.4
     # via
     #   google-genai
@@ -2052,6 +2213,7 @@ xarray==2026.12.0
     #   gridaurora
     #   igrf
     #   iri2016
+    #   kaipy
     #   lowtran
     #   msise00
     #   mt-io
