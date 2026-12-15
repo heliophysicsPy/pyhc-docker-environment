@@ -13,11 +13,6 @@
 # latest PyPI versions that satisfy these constraints.
 # ============================================
 
-# Temporary Python 3.13 workaround: current Kaipy releases require Python<3.13.
-# Use 1.0.6 until a supported current release is available (tracked from #47).
-# Restore its import in import-test.ipynb when this constraint is removed.
-kaipy<1.0.7
-
 # Temporary exclusion: EUVpy's Python-3.13-compatible pyGAM dependency requires
 # SciPy<1.17, conflicting with current pyDARN and irispy-lmsal (tracked from #47).
 # Restore its package entry and import-test.ipynb import once dependencies work.
