@@ -462,11 +462,11 @@ glymur==0.15.0.post2
     # via sunpy
 goesutils==1.0.8
     # via -r docker/pyhc-environment/contents/packages.txt
-google-auth==2.63.6
+google-auth==2.63.7
     # via google-genai
 google-crc32c==1.9.1
     # via zarr
-google-genai==3.9.0
+google-genai==3.11.1
     # via helioai-agent
 googleapis-common-protos==1.76.0
     # via opentelemetry-exporter-otlp-proto-grpc
@@ -561,7 +561,7 @@ httpx2==2.18.1
     #   mcp
     #   openai
     #   sscws
-huggingface-hub==2.7.0
+huggingface-hub==2.8.0
     # via
     #   helioai-agent
     #   kernels
@@ -577,7 +577,7 @@ hvpy==1.1.0
     # via sunpy
 hyperframe==6.1.0
     # via h2
-hypothesis==6.174.1
+hypothesis==6.177.1
     # via
     #   pyhc-core
     #   pytest-astropy
@@ -674,7 +674,7 @@ jinja2==3.1.6
     #   solarmach
     #   torch
     #   viresclient
-jiter==0.19.0
+jiter==0.20.1
     # via openai
 jmespath==1.1.0
     # via
@@ -749,7 +749,7 @@ kamodo-ccmc==26.11.4
     #   pyhc-core
 kamodo-core-official==26.12.1
     # via kamodo-ccmc
-kernels==0.19.1
+kernels==0.19.3
     # via transformers
 keyring==25.7.0
     # via
@@ -1140,14 +1140,14 @@ ommbv==1.1.0
     # via -r docker/pyhc-environment/contents/packages.txt
 onnxruntime==1.32.0
     # via chromadb
-openai==3.69.1
+openai==3.72.0
     # via helioai-agent
 opencv-python==4.14.0.94
     # via
     #   asilib
     #   pyucalgarysrs
     #   sunpy
-opentelemetry-api==1.46.1
+opentelemetry-api==1.46.2
     # via
     #   chromadb
     #   fastapi
@@ -1155,22 +1155,22 @@ opentelemetry-api==1.46.1
     #   opentelemetry-exporter-otlp-proto-grpc
     #   opentelemetry-sdk
     #   opentelemetry-semantic-conventions
-opentelemetry-exporter-otlp-common==0.67b1
+opentelemetry-exporter-otlp-common==0.67b2
     # via opentelemetry-exporter-otlp-proto-grpc
-opentelemetry-exporter-otlp-proto-common==1.46.1
+opentelemetry-exporter-otlp-proto-common==1.46.2
     # via opentelemetry-exporter-otlp-proto-grpc
-opentelemetry-exporter-otlp-proto-grpc==1.46.1
+opentelemetry-exporter-otlp-proto-grpc==1.46.2
     # via chromadb
-opentelemetry-proto==1.46.1
+opentelemetry-proto==1.46.2
     # via
     #   opentelemetry-exporter-otlp-proto-common
     #   opentelemetry-exporter-otlp-proto-grpc
-opentelemetry-sdk==1.46.1
+opentelemetry-sdk==1.46.2
     # via
     #   chromadb
     #   opentelemetry-exporter-otlp-common
     #   opentelemetry-exporter-otlp-proto-grpc
-opentelemetry-semantic-conventions==0.67b1
+opentelemetry-semantic-conventions==0.67b2
     # via opentelemetry-sdk
 orderly-set==5.5.0
     # via deepdiff
@@ -1331,7 +1331,7 @@ pluggy==1.7.0
     #   pytest
     #   pytest-cov
     #   pytest-xdist
-portalocker==4.4.2
+portalocker==4.5.0
     # via pysat
 pox==0.3.7
     # via pathos
@@ -1341,7 +1341,7 @@ pre-commit==4.7.0
     # via richpool
 progressbar==2.5
     # via kaipy
-prometheus-client==0.26.0
+prometheus-client==0.27.0
     # via jupyter-server
 prompt-toolkit==3.0.53
     # via ipython
@@ -1372,7 +1372,7 @@ pyasn1==0.6.5
     # via pyasn1-modules
 pyasn1-modules==0.4.2
     # via google-auth
-pyaurorax==1.27.1
+pyaurorax==1.28.0
     # via -r docker/pyhc-environment/contents/packages.txt
 pyavm==0.9.10
     # via reproject
@@ -1451,7 +1451,7 @@ pymap3d==3.2.0
     #   dascutils
 pyogrio==0.13.0
     # via geopandas
-pyparsing==3.3.3
+pyparsing==3.3.4
     # via matplotlib
 pypika==0.51.1
     # via chromadb
@@ -1628,7 +1628,7 @@ python-forge==18.6.0
     # via kamodo-core-official
 python-json-logger==4.2.0
     # via jupyter-events
-python-multipart==0.0.34
+python-multipart==0.0.36
     # via mcp
 pytplot==1.7.28
     # via -r docker/pyhc-environment/contents/packages.txt
@@ -1636,7 +1636,7 @@ pytplot-mpl-temp==2.2.79
     # via -r docker/pyhc-environment/contents/packages.txt
 pytz==2026.6
     # via flask-restful
-pyucalgarysrs==1.28.3
+pyucalgarysrs==1.29.0
     # via pyaurorax
 pyverbplt==24.9
     # via kamodo-ccmc
@@ -1892,7 +1892,7 @@ six==1.17.0
     #   rfc3339-validator
 skywinder==0.0.3
     # via -r docker/pyhc-environment/contents/packages.txt
-slack-sdk==3.51.0
+slack-sdk==3.52.0
     # via
     #   kaipy
     #   swxsoc
@@ -1936,7 +1936,7 @@ sqlalchemy==2.1.10
     #   obspy
 sscws==2.5.3
     # via geospacelab
-sse-starlette==4.0.0
+sse-starlette==4.0.1
     # via mcp
 stack-data==0.6.3
     # via ipython
@@ -2037,7 +2037,7 @@ toolz==1.2.0
     #   dask
     #   partd
     #   pysat
-torch==2.15.0+cpu
+torch==2.16.0+cpu
     # via
     #   helioai-agent
     #   sentence-transformers
@@ -2049,7 +2049,7 @@ tornado==6.6.2
     #   jupyter-server
     #   jupyterlab
     #   terminado
-tqdm==4.70.1
+tqdm==4.70.2
     # via
     #   chromadb
     #   dkist
@@ -2092,9 +2092,9 @@ truststore==0.10.5
     #   httpx2
 turbohtml==1.17.3
     # via nbconvert
-ty==1.4.0
+ty==1.5.0
     # via richpool
-typer==0.29.3
+typer==0.29.4
     # via
     #   chromadb
     #   transformers
@@ -2153,9 +2153,9 @@ urllib3==2.8.1
     #   responses
     #   savic
     #   speasy
-uv==0.13.15
+uv==0.13.17
     # via sciqlop
-uvicorn==0.57.0
+uvicorn==0.58.0
     # via
     #   chromadb
     #   helioai-agent
