@@ -118,7 +118,7 @@ speasy | 1.10.0
 spiceypy | 8.4.0
 sunkit-image | 0.7.0
 sunkit-instruments | 0.6.2
-sunpy | 8.0.1
+sunpy | 8.0.2
 sunraster | 0.7.0
 swvo | 1.3.1
 swxsoc | 0.2.4
