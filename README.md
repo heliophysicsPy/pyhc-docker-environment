@@ -114,7 +114,7 @@ solarmach | 0.6.0
 solo-epd-loader | 0.4.4
 space-packet-parser | 6.2.0
 spacepy | 0.8.0
-speasy | 1.10.0
+speasy | 1.11.0
 spiceypy | 8.4.0
 sunkit-image | 0.7.0
 sunkit-instruments | 0.6.2
