@@ -452,7 +452,7 @@ geopandas==1.2.1
     # via kaipy
 georinex==1.16.2
     # via -r docker/pyhc-environment/contents/packages.txt
-geospacelab==0.15.0
+geospacelab==0.15.1
     # via -r docker/pyhc-environment/contents/packages.txt
 gfz-api-client==0.1.0
     # via kaipy
@@ -516,7 +516,7 @@ h5py==3.16.0
     #   viresclient
 hacking==8.1.0
     # via pysat
-hapiclient==0.3.3
+hapiclient==0.3.4
     # via
     #   -r docker/pyhc-environment/contents/packages.txt
     #   gcmprocpy
@@ -570,7 +570,7 @@ humanize==4.17.0
     #   speasy
 hvpy==1.1.0
     # via sunpy
-hypothesis==6.177.1
+hypothesis==6.177.3
     # via
     #   pyhc-core
     #   sunpy
@@ -1984,7 +1984,7 @@ terminado==0.19.0
     # via
     #   jupyter-server
     #   jupyter-server-terminals
-texttable==1.7.5
+texttable==1.7.6
     # via
     #   pyaurorax
     #   pyucalgarysrs
