@@ -108,7 +108,7 @@ regularizepsf | 1.2.1
 sammi-cdf | 1.1.0
 savic | 1.2.7
 sciencedates | 1.5.0
-SciQLop | 0.14.1
+SciQLop | 0.14.2
 SkyWinder | 0.0.3
 solarmach | 0.6.0
 solo-epd-loader | 0.4.4

@@ -309,7 +309,7 @@ csem-midl==1.1.4
     # via swvo
 cycler==0.12.1
     # via matplotlib
-cyclopts==5.8.1
+cyclopts==5.9.0
     # via speasy
 cython==3.3.2
     # via geospacelab
@@ -684,7 +684,7 @@ jplephem==2.24
     # via sunpy
 json5==0.17.3
     # via jupyterlab-server
-jsonpointer==3.12
+jsonpointer==3.13
     # via jsonschema
 jsonschema==4.26.0
     # via
@@ -856,9 +856,9 @@ mcalf==1.0.0
     # via -r docker/pyhc-environment/contents/packages.txt
 mccabe==0.7.0
     # via flake8
-mcp==2.4.0
+mcp==2.4.1
     # via helioai-agent
-mcp-types==2.4.0
+mcp-types==2.4.1
     # via mcp
 mdurl==0.1.2
     # via markdown-it-py
@@ -1133,7 +1133,7 @@ ommbv==1.1.0
     # via -r docker/pyhc-environment/contents/packages.txt
 onnxruntime==1.32.0
     # via chromadb
-openai==3.74.1
+openai==3.76.1
     # via helioai-agent
 opencv-python==4.14.0.94
     # via
@@ -1417,7 +1417,7 @@ pyflakes==3.4.0
     # via flake8
 pyflct==0.3.1
     # via -r docker/pyhc-environment/contents/packages.txt
-pygments==2.21.0
+pygments==2.21.1
     # via
     #   icecream
     #   ipython
@@ -1456,7 +1456,7 @@ pyproj==3.8.0
     #   pyaurorax
 pyproject-hooks==1.3.3
     # via build
-pyqt5==5.15.11
+pyqt5==5.15.12
     # via
     #   lofarsun
     #   pyqtwebengine
@@ -1469,7 +1469,7 @@ pyqt5-sip==12.20.2
     #   pyqtwebengine
 pyqtgraph==0.14.0
     # via pytplot
-pyqtwebengine==5.15.7
+pyqtwebengine==5.15.8
     # via pytplot
 pyqtwebengine-qt5==5.15.19
     # via pyqtwebengine
@@ -1838,7 +1838,7 @@ scipy==1.18.1
     #   swvo
     #   themisasi
     #   xgboost
-sciqlop==0.14.1
+sciqlop==0.14.2
     # via -r docker/pyhc-environment/contents/packages.txt
 secretstorage==3.5.0
     # via keyring
