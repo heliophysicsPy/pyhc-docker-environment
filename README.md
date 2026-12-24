@@ -58,7 +58,7 @@ amisrsynthdata | 1.2.0
 apexpy | 2.1.1
 asilib | 0.30.1
 ccsdspy | 2.1.0
-cdflib | 1.3.16
+cdflib | 1.3.17
 cloudcatalog | 1.3.3
 dascutils | 2.3.0
 dbprocessing | 0.1.0
