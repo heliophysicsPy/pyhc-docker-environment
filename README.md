@@ -91,7 +91,7 @@ ocbpy | 0.7.0
 OMMBV | 1.1.0
 plasmapy | 2026.2.0
 pyaurorax | 1.28.0
-pycdfpp | 0.20.0
+pycdfpp | 0.21.0
 pydarn | 4.3
 pyflct | 0.3.1
 pyhc-core[tests] | 0.0.9
